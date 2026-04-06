@@ -1,33 +1,37 @@
 {
-	"name": "weboftalent/links",
-	"description": "Add editable links to any DataObject",
-	"type": "silverstripe-vendormodule",
-	"keywords": ["silverstripe", "links", "hyperlinks"],
-	"authors": [
-		{
-			"name": "Gordon Anderson",
-			"email": "gordon.b.anderson@gmail.com",
-			"homepage": "https://github.com/gordonbanderson/Silverstripe-Links-Module",
-			"role": "Developer"
-		}
-	],
-	"require": {
-		"silverstripe/cms": "^4"
-	},
-	"autoload": {
-		"psr-4": {
-			"WebOfTalent\\Links\\": "code/",
-			"WebOfTalent\\Links\\Tests\\": "tests/"
-		}
-	},
-	"extra": {
-		"expose": [
-			"icons",
-			"javascript"
-		]
-	},
-	"support": {
-        "issues": "https://github.com/gordonbanderson/Silverstripe-Links-Module/issues"
-    },
-	"license": "BSD-3-Clause"
+  "name": "weboftalent/links",
+  "description": "Add editable links to any DataObject",
+  "type": "silverstripe-vendormodule",
+  "keywords": [
+    "silverstripe",
+    "links",
+    "hyperlinks"
+  ],
+  "authors": [
+    {
+      "name": "Gordon Anderson",
+      "email": "gordon.b.anderson@gmail.com",
+      "homepage": "https://github.com/gordonbanderson/Silverstripe-Links-Module",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "silverstripe/cms": "^4"
+  },
+  "autoload": {
+    "psr-4": {
+      "WebOfTalent\\Links\\": "code/",
+      "WebOfTalent\\Links\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "expose": [
+      "icons",
+      "javascript"
+    ]
+  },
+  "support": {
+    "issues": "https://github.com/gordonbanderson/Silverstripe-Links-Module/issues"
+  },
+  "license": "BSD-3-Clause"
 }
